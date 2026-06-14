@@ -1,0 +1,9 @@
+======== REST API:
+1.What endpoint lists all public repositories for a specific user? 
+-https://api.github.com/users/USERNAME/repos
+2.What query parameters can you use to sort the results?
+-Sort & Direction
+3.What is the rate limit for unauthenticated requests?
+-The primary rate limit for unauthenticated requests is 60 requests per hour.
+4.What Accept header does GitHub recommend? 
+-Most GitHub REST API endpoints specify that you should pass an Accept header with a value of application/vnd.github+json.
